@@ -2,3 +2,5 @@
 # Chancery
 
 * [Home](https://github.com/UoaWDCC/Chancery_front/wiki)
+* [Setup](https://github.com/UoaWDCC/Chancery_front/wiki/Setup)
+* [Tools](https://github.com/UoaWDCC/Chancery_front/wiki/Tools)
